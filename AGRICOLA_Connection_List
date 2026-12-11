@@ -1,0 +1,33 @@
+AGRICOLA – Complete Connection List
+Board: Arduino Uno
+1. OLED Display (SSD1306)
+- VCC → 5V
+- GND → GND
+- SDA → A4
+- SCL → A5
+2. Soil Moisture Sensor
+- VCC → 5V
+- GND → GND
+- AO → A0
+3. Heart Rate Sensor
+- VCC → 5V (if supported)
+- GND → GND
+- Signal → A1
+4. Touch Sensor
+- VCC → 5V
+- GND → GND
+- OUT → D2
+5. L298N Motor Driver
+- ENA → D6
+- IN1 → D7
+- IN2 → D8
+- GND → Arduino GND
+6. DC Water Pump
+- Pump positive wire → L298N OUT1
+- Pump negative wire → L298N OUT2
+- External power supply positive → L298N motor power input (+12V/Vs, as appropriate)
+- External power supply negative → L298N GND
+7. Common Ground
+- Arduino GND → L298N GND
+- External power supply GND → L298N GND
+Project name: AGRICOLA – Smart Agriculture System 🌱
